@@ -1,52 +1,36 @@
-\# 📺 YouTube Comment Scraper (Excel Exporter)
+# 📺 YouTube Comment Scraper (Excel Exporter)
 
+This tool extracts comments from any YouTube video within the limits you specify using the YouTube Data API v3 and converts them into an analyzable Excel (`.xlsx`) file.
 
+---
 
-Bu araç, \*\*YouTube Data API v3\*\* kullanarak herhangi bir YouTube videosundaki yorumları belirlediğiniz limitler dahilinde çeker ve analiz edilebilir bir \*\*Excel (`.xlsx`)\*\* dosyasına dönüştürür.
+## ✨ Featured Features
 
+- Automatic URL Analysis: Automatically extracts the Video ID from standard or shortened YouTube links.
 
+- Flexible Limits: You specify how many comments you want to extract.
 
-\---
+Example: 100, 1000, 10000+
 
+- Rich Dataset:
 
+Exports the following information:
 
-\## ✨ Öne Çıkan Özellikler
+- Author name
 
+- - Comment text
 
+- Number of likes
 
-\- \*\*Otomatik URL Analizi:\*\* Video ID'sini standart veya kısaltılmış YouTube linklerinden otomatik olarak ayıklar.
+- Publication date
 
-\- \*\*Esnek Limitler:\*\* Kaç yorum çekmek istediğinizi siz belirlersiniz.  
+- * Progress Tracking: You can see how much of the process is completed in real-time via the terminal using the `tqdm` library.
 
-&#x20; Örnek: `100`, `1000`, `10000+`
+---
 
-\- \*\*Zengin Veri Seti:\*\*  
+## 🛠️ Installation and Preparation
 
-&#x20; Aşağıdaki bilgileri dışa aktarır:
-
-&#x20; - Yazar adı
-
-&#x20; - Yorum metni
-
-&#x20; - Beğeni sayısı
-
-&#x20; - Yayınlanma tarihi
-
-\- \*\*İlerleme Takibi:\*\* `tqdm` kütüphanesi ile terminal üzerinden işlemin ne kadarının tamamlandığını anlık görebilirsiniz.
-
-
-
-\---
-
-
-
-\## 🛠️ Kurulum ve Hazırlık
-
-
-
-\### 1) Depoyu klonlayın
-
-
+### 1) Clone the repository
 
 ```bash
 
@@ -54,60 +38,38 @@ git clone https://github.com/mertyigitdagli/youtube-comment-scraper.git
 
 cd youtube-comment-scraper
 
-
-
-\### 2) Gerekli kütüphaneleri yükleyin
-
-
+### 2) Install the necessary libraries
 
 ```bash
 pip install -r requirements.txt
 
+### 3) Obtain the YouTube API key
 
+* Go to Google Cloud Console.
 
+* Create a new project.
 
+* Enable the YouTube Data API v3 service.
 
-\### 3) YouTube API anahtarı alın
+Create a new API Key from the Credentials tab.
 
-&#x09;Google Cloud Console adresine gidin.
+### 🚀 Usage
 
-&#x09;Yeni bir proje oluşturun.
+When you run the script, you will be asked for the following information in order:
 
-&#x09;YouTube Data API v3 servisini etkinleştirin.
+Video URL
 
-&#x09;Credentials (Kimlik Bilgileri) sekmesinden yeni bir API Key oluşturun.
+Your API key
 
+Number of comments to retrieve
 
-
-
-
-\### 🚀 Kullanım
-
-
-
-Scripti çalıştırdığınızda sizden sırasıyla şu bilgiler istenir:
-
-
-
-Video URL’si
-
-API anahtarınız
-
-Çekilecek yorum miktarı
-
-
-
-Çalıştırmak için: 
+To run:
 
 python main.py
 
+### 📦 Dependencies
 
-
-
-
-\### 📦 Bağımlılıklar
-
-Bu proje aşağıdaki Python kütüphanelerini kullanır:
+This project uses the following Python libraries:
 
 google-api-python-client
 
@@ -117,17 +79,10 @@ tqdm
 
 openpyxl
 
-
-
-\### 📌 Gereksinimler
+### 📌 Requirements
 
 Python 3.8+
 
-İnternet bağlantısı
+Internet connection
 
-Geçerli bir YouTube Data API v3 anahtarı
-
-
-
-
-
+A valid YouTube Data API v3 key
